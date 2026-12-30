@@ -2,6 +2,10 @@
 
 # إدارة العقارات
 
+
+![مخطط آلية عمل Property Management](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [تحميل المشروع](https://github.com/shakaleita/Property-management-system/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Property-management-system/actions)
