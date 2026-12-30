@@ -1,5 +1,11 @@
 # Property Management System
 
+<!-- DS9-discovery -->
+**Real estate property management system in C# — source code, local demo and automated tests.**
+
+Property reservations, exclusive holds, expiration and sale-state validation. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A property reservation should protect an exclusive hold.**
 
