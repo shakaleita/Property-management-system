@@ -1,5 +1,7 @@
 # Property Management System
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Real estate property management system in C# — source code, local demo and automated tests.**
 
